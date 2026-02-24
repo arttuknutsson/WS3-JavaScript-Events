@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Dynamic event listeners</title>
+</head>
+<body>
+
+<h1 id="myH1" style="cursor:pointer;">Click this!</h1>
+<button id="removeBtn">Remove listener</button>
+
+<script>
+    console.log("Script running");
+
+    const element = document.getElementById("myH1");
+    const removeBtn = document.getElementById("removeBtn");
+
+    function sayHello() {
+        console.log("H1 clicked");
+        alert("Hello World!");
+    }
+
+    element.addEventListener("click", sayHello);
+
+    function removeListener() {
+        element.removeEventListener("click", sayHello);
+        console.log("Listener removed");
+        alert("Listener removed");
+    }
+
+    removeBtn.addEventListener("click", removeListener);
+
+</script>
+
+</body>
+</html>

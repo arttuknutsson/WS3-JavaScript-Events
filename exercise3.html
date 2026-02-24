@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Functions for Events</title>
+</head>
+
+<body>
+
+<h1>Named Functions for Demo</h1>
+
+<p>Click button to see browser info</p>
+
+<button onclick="myFunction()">Try it</button>
+
+<p id="demo"></p>
+
+<script>
+function myFunction() {
+    document.getElementById("demo").innerHTML =
+    "Browser name: " + navigator.appName +
+    "<br>Code name: " + navigator.appCodeName;
+}
+</script>
+
+</body>
+</html>

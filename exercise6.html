@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Multiple Listeners</title>
+</head>
+<body>
+
+<button id="btn">Click for Multiple</button>
+
+<script>
+    const element = document.getElementById("btn");
+
+    element.onclick = function () {
+        alert("First");
+    };
+
+    element.onclick = function () {
+        alert("Second");
+    };
+    element.addEventListener("click", function () {
+        alert("Third");
+    });
+
+    element.addEventListener("click", function () {
+        alert("Fourth");
+    });
+</script>
+
+</body>
+</html>

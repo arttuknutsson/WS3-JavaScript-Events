@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Browser Compatibility</title>
+</head>
+<body>
+
+<button id="compatBtn">Compatible click</button>
+
+<script>
+    const btn = document.getElementById("compatBtn");
+
+    function compatClick() {
+        alert("Compatible click!");
+    }
+
+    if (window.addEventListener) {
+        btn.addEventListener("click", compatClick);
+    } else if (window.attachEvent) {
+        btn.attachEvent("onclick", compatClick);
+    }
+</script>
+</body>
+</html>
